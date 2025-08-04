@@ -36,3 +36,34 @@ Install `pygame` using pip:
 
 ```bash
 pip install pygame
+```
+
+### ▶️ Run the Application
+
+```bash
+python brick.py
+```
+---
+
+## 🛠️ Features
+- Smooth paddle and ball movement
+- Dynamic brick layout
+- Real-time score tracking
+- Game over and restart functionality
+- Simple and clean UI using Pygame
+
+---
+
+## 🧩 Future Enhancements
+- Add multiple levels with increasing difficulty
+- Include sound effects and background music
+- Add power-ups (e.g., multi-ball, paddle size increase)
+- Track high scores
+- Add animations and visual effects
+
+---
+
+## 📜 License
+This project is open-source and free to use for learning and personal development.
+
+
